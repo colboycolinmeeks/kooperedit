@@ -1,0 +1,12 @@
+KooperEdit
+Copyright 2026 Colin Meeks
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It includes third-party open source software, listed with the full text of
+each licence in THIRD_PARTY_LICENSES.md.
+
+QEdit and SemWare are trademarks of their respective owners. KooperEdit is
+an independent project inspired by the design of SemWare's QEdit editor; it
+is not affiliated with, endorsed by, or sponsored by SemWare, and contains no
+SemWare code.

@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an idea or a QEdit feature you miss
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: Describe the task or problem, not just the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could KooperEdit help?
+      description: Commands, keys, menus or script API you have in mind. If QEdit did this, how did it behave?
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Can a script do it today?
+      description: If you've tried with init.js or the script workspace, what was missing?

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/colboycolinmeeks/kooperedit/security/advisories/new
+    about: Please report security problems privately, not as an issue.
+  - name: Scripting guide
+    url: https://github.com/colboycolinmeeks/kooperedit/blob/main/SCRIPTING.md
+    about: The JavaScript API, every command, and tested sample scripts.

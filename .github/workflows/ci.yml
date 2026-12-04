@@ -1,0 +1,37 @@
+# Runs the format check, go vet and the tests on every push to main and on
+# every pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+
+      - name: Format check, vet and tests
+        run: make check
+
+      - name: Generated docs are up to date
+        run: |
+          make docs
+          git diff --exit-code || { echo "::error::Generated docs are out of date: run 'make docs' and commit the result"; exit 1; }
+
+      - name: Cross-compile for every release platform
+        if: matrix.os == 'ubuntu-latest'
+        run: make release

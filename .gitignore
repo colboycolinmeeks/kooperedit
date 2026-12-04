@@ -1,0 +1,5 @@
+# Build output (make build / make release / make cover)
+/bin/
+/dist/
+coverage.out
+coverage.html
